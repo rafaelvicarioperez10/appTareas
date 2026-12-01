@@ -2,55 +2,66 @@
   box-sizing: border-box;
 }
 
-.container{
-    max-width: 400px;
-    margin: 0 auto;
-    padding: 50px;
-    border: 2px solid #ccc;
-    border-radius: 5px;
-     box-shadow:
-    inset 2px 2px 3px #e6bdbd,   /* luz interior */
-    inset -2px -2px 3px #444; /* sombra interior */
-}
-#imagen{
-    max-width: 100%;
-    height: auto;
+.container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 50px;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  box-shadow:
+    inset 2px 2px 3px #e6bdbd,
+    /* luz interior */
+    inset -2px -2px 3px #444;
+  /* sombra interior */
 }
 
-h1{
-    text-align: center;
-    color: #333;
-    font-size: 24px;
-    margin-bottom: 20px;
+#imagen {
+
+  max-width: 100%;
+  height: auto;
+  margin-top: 10%;
+
 }
-textarea{
-    width: 100%;
-    padding: 10px;
-    margin-bottom: 10px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    box-sizing: border-box;
+
+h1 {
+  text-align: center;
+  color: #333;
+  font-size: 24px;
+  margin-bottom: 20px;
 }
-button{
-    width: 100%;
-    padding: 10px;
-    background-color: #4CAF50;
-    color: white;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
+
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
 }
-input{
-    width: 100%;
-    padding: 10px;
-    margin-bottom: 10px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-    box-sizing: border-box;
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
 }
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
 #listaTareas li {
   margin-bottom: 15px;
 }
+
 .botones-tarea {
   display: flex;
   gap: 6px;
@@ -62,10 +73,12 @@ input{
   padding: 5px 10px;
   margin: 0;
 }
+
 .nombre-usuario {
-  color:brown;
+  color: brown;
   font-weight: bold;
 }
+
 @media (max-width: 768px) {
   .container {
     width: calc(100% - 32px);
@@ -77,6 +90,7 @@ input{
     box-sizing: border-box;
   }
 }
+
 @media (max-width: 600px) {
   .container {
     width: calc(100% - 24px);
