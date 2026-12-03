@@ -3,24 +3,22 @@
 }
 
 .container {
-  max-width: 400px;
+  max-width: 450px;
   margin: 0 auto;
   padding: 50px;
-  border: 2px solid #ccc;
-  border-radius: 5px;
+  border: 5px solid #fafbfa;
+  border-radius: 20px;
   box-shadow:
-    inset 2px 2px 3px #e6bdbd,
+    inset 4px 4px 5px #e6bdbd,
     /* luz interior */
-    inset -2px -2px 3px #444;
+    inset -4px -4px 5px #444;
   /* sombra interior */
 }
 
 #imagen {
-
   max-width: 100%;
   height: auto;
   margin-top: 10%;
-
 }
 
 h1 {
@@ -79,15 +77,141 @@ input {
   font-weight: bold;
 }
 
+/* Estilos añadidos para el calendario semanal y sus tareas */
+.calendario {
+  margin: 28px 0 36px;
+  padding: 20px;
+  background: #111;
+  color: #fff;
+  border-radius: 18px;
+}
+
+.calendario-cabecera {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.calendario-cabecera h2 {
+  margin: 0;
+  text-align: center;
+  font-size: 20px;
+  text-transform: capitalize;
+}
+
+button.navegar-semana {
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  background: transparent;
+  color: white;
+  font-size: 30px;
+  line-height: 1;
+}
+
+.dias-semana {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+  margin: 20px 0 24px;
+}
+
+.dia-semana {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 78px;
+  padding: 8px 2px;
+  color: #bbb;
+  background: transparent;
+}
+
+.dia-semana .letra {
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.dia-semana .numero {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.dia-semana.seleccionado {
+  background: #ff6938;
+  color: #fff;
+  border-radius: 18px;
+}
+
+.dia-semana.hoy:not(.seleccionado) {
+  outline: 1px solid #ff6938;
+  border-radius: 16px;
+}
+
+.titulo-dia {
+  margin: 0 0 14px;
+  font-size: 20px;
+}
+
+.formulario-dia textarea {
+  width: 100%;
+  min-height: 76px;
+  resize: vertical;
+  background: #fff;
+}
+
+.formulario-dia button {
+  width: 100%;
+  background: #ff6938;
+}
+
+.lista-dia {
+  padding-left: 24px;
+}
+
+.lista-dia li {
+  margin-bottom: 14px;
+}
+
+.lista-dia p {
+  color: #ccc;
+}
+
+.lista-dia li button.boton-tarea {
+  width: auto;
+  padding: 5px 10px;
+  margin: 0;
+}
+
 @media (max-width: 768px) {
   .container {
     width: calc(100% - 32px);
+    max-width: 400px;
     padding: 24px;
   }
 
   input,
   button {
     box-sizing: border-box;
+  }
+
+  .calendario {
+    width: 100%;
+    min-width: 0;
+    padding: 16px 10px;
+  }
+
+  .dias-semana {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 1px;
+  }
+
+  .dia-semana {
+    min-width: 0;
+    padding-left: 0;
+    padding-right: 0;
   }
 }
 
@@ -106,6 +230,26 @@ input {
   button {
     box-sizing: border-box;
   }
+
+  .calendario {
+    padding: 14px 8px;
+  }
+
+  .calendario-cabecera {
+    gap: 4px;
+  }
+
+  .calendario-cabecera h2 {
+    font-size: 18px;
+  }
+
+  .dia-semana {
+    min-height: 64px;
+  }
+
+  .dia-semana .numero {
+    font-size: 17px;
+  }
 }
 
 @media (max-width: 480px) {
@@ -116,4 +260,38 @@ input {
   h1 {
     font-size: 20px;
   }
+
+  .calendario {
+    padding: 12px 6px;
+    border-radius: 12px;
+  }
+
+  .calendario-cabecera h2 {
+    font-size: 16px;
+  }
+
+  button.navegar-semana {
+    width: 30px;
+    height: 36px;
+    font-size: 26px;
+  }
+
+  .dias-semana {
+    margin: 14px 0 18px;
+  }
+
+  .dia-semana {
+    min-height: 58px;
+    gap: 5px;
+  }
+
+  .dia-semana .letra {
+    font-size: 10px;
+  }
+
+  .dia-semana .numero {
+    font-size: 15px;
+  }
 }
+
+

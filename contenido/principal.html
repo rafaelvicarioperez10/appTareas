@@ -15,17 +15,34 @@
         <p id="mensaje"></p>
 
         <div>
-            <textarea required  id="tarea" placeholder="Ingrese una tarea"></textarea>
+            <textarea required id="tarea" placeholder="Ingrese una tarea global"></textarea>
             <button id="agregar" onclick="agregarTarea()">Agregar</button>
         </div>
         <div id="sinTareas" class="sin-tareas">
-
             <span> Añade una tarea</span>
             <span emoji>📝</span>
         </div>
+
+        <!-- Calendario semanal añadido -->
+        <section id="calendario" class="calendario">
+            <div class="calendario-cabecera">
+                <button type="button" id="semanaAnterior" class="navegar-semana" aria-label="Semana anterior">‹</button>
+                <h2 id="tituloCalendario"></h2>
+                <button type="button" id="semanaSiguiente" class="navegar-semana"
+                    aria-label="Semana siguiente">›</button>
+            </div>
+            <div id="diasSemana" class="dias-semana" aria-label="Selecciona un día"></div>
+            <h3 id="tituloDia" class="titulo-dia"></h3>
+            <form id="formularioDia" class="formulario-dia">
+                <textarea id="tareaDia" placeholder="Ingrese una tarea para este día" required></textarea>
+                <button type="submit">Agregar tarea del día</button>
+            </form>
+            <ul id="listaTareasDia"></ul>
+        </section>
+
         <div>
             <h2>
-                Mi lista de tareas:
+                Mi lista de tareas globales:
             </h2>
             <span emoji>😎</span>
         </div>
